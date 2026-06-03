@@ -1,0 +1,21 @@
+{
+  "name": "Momo",
+  "niche": "韓劇粉",
+  "voice_style": "自嘲共鳴型",
+  "keywords": [
+    "韓劇",
+    "kpop"
+  ],
+  "sample_count": 0,
+  "painpoint_buckets": [
+    "基本痛點",
+    "使用感",
+    "改善效果"
+  ],
+  "corpus": {
+    "painpoints": [],
+    "sensory": [],
+    "effects": [],
+    "ctas": []
+  }
+}
